@@ -1,0 +1,104 @@
+/* * reset — margin და padding ნულზე */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+ 
+/* body: font-family, color, line-height */
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: #e5e7eb;                    /* hex ფერი */
+  background-color: rgb(15, 23, 42); /* rgb ფერი */
+  line-height: 1.6;
+  font-size: 18px;
+}
+ 
+main {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+ 
+/* ===== tag სელექტორები ===== */
+h1 {
+  font-size: 48px;
+  text-align: center;
+  color: #facc15;
+}
+ 
+h2 {
+  font-size: 28px;
+  margin-top: 32px;
+  margin-bottom: 8px;
+  color: rgb(96, 165, 250);
+}
+ 
+blockquote {
+  margin: 24px 0;
+  padding: 12px 20px;
+  border-left: 4px solid #facc15;
+  font-style: italic;
+  background-color: rgb(30, 41, 59);
+}
+ 
+p { margin-bottom: 12px; }
+ul, ol { padding-left: 24px; }
+a { color: #38bdf8; }
+ 
+/* ===== class სელექტორები (kebab-case) ===== */
+.site-header {
+  text-align: center;
+  padding: 40px 20px;
+  background-color: #1e293b;
+}
+ 
+.movie-poster {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto 24px;
+  border-radius: 12px;
+}
+ 
+.comment-box {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+ 
+.comment-box input,
+.comment-box button {
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 6px;
+  border: 1px solid #475569;
+}
+ 
+.comment-box button {
+  background-color: #facc15;
+  cursor: pointer;
+}
+ 
+/* ===== id სელექტორი ===== */
+/* შეგნებული კონფლიქტი: h1-ს ფერი ზემოთ ყვითელია (#facc15),
+   აქ კი #main-title თეთრს აძლევს.
+   ვინ იგებს? id იგებს, რადგან id-ს სპეციფიკურობა (1,0,0)
+   უფრო მაღალია, ვიდრე tag-ის (0,0,1). ამიტომ სათაური თეთრი იქნება. */
+#main-title {
+  color: #ffffff;
+}
+ 
+footer {
+  text-align: center;
+  padding: 20px;
+  font-size: 14px;
+  color: rgb(148, 163, 184);
+}
+ 
+/* მობილური */
+@media (max-width: 600px) {
+  h1 { font-size: 32px; }
+  h2 { font-size: 22px; }
+}
+ 
